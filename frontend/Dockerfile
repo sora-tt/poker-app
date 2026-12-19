@@ -1,4 +1,4 @@
-FROM node:23-slim
+FROM node:24-slim
 
 WORKDIR /app
 
@@ -10,4 +10,3 @@ RUN npm install
 COPY . .
 
 CMD ["npm", "start"]
-
